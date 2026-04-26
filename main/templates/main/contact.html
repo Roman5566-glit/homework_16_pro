@@ -1,0 +1,7 @@
+{% extends 'main/base.html' %}
+{% block content %}
+    <h1>{{ title }}</h1>
+    <p>Email: {{ email|default:"адреса не вказана" }}</p>
+    <p>Телефон: {{ phone }}</p>
+    <p>Наявність офісу: {{ has_office|yesno:"Є в наявності,Відсутній" }}</p>
+{% endblock %}
